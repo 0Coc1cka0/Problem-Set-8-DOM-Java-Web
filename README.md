@@ -1,8 +1,8 @@
-# 🚀 Problem Set 8 — Web Development & Networking Fundamentals
+# ( ﾉ ﾟｰﾟ)ﾉ Problem Set 8 — Web Development & Networking Fundamentals
 
 Учебный проект, объединяющий базовые концепции работы сети, работу с внешними API на Python и создание интерактивного веб-приложения (**Personal Learning Dashboard**) с использованием HTML, CSS и JavaScript.
 
-**Автор:** Аникин Данил (`K1ber Coc1cka-_-`)  
+**Автор:** А. Данил (`Coc1cka-_-`)  
 **Дата выполнения:** 22.12.2026
 
 ---
