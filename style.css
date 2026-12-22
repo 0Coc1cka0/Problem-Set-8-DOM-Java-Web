@@ -1,0 +1,118 @@
+/* 1. Общие стили */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f2f5;
+    color: #333333;
+    margin: 0;
+    padding: 20px;
+}
+
+/* Основной контейнер по центру */
+.container {
+    width: 800px;
+    margin: 0 auto;
+}
+
+h1 {
+    font-size: 32px;
+    color: #1a202c;
+}
+
+h2 {
+    font-size: 22px;
+    margin-top: 0;
+}
+
+h3 {
+    font-size: 18px;
+}
+
+/* Навигация */
+.nav {
+    list-style-type: none;
+    padding: 0;
+    margin-bottom: 20px;
+}
+
+.nav li {
+    display: inline-block;
+    margin-right: 15px;
+}
+
+.nav a {
+    text-decoration: none;
+    color: #ffffff;
+    background-color: #4a90e2;
+    padding: 8px 14px;
+    border-radius: 6px;
+}
+
+.nav a:hover {
+    background-color: #357abd;
+}
+
+/* 2. Карточки .box */
+.box {
+    width: 100%;
+    background-color: #ffffff;
+    border: 1px solid #dddddd;
+    border-radius: 10px;
+    padding: 20px;
+    margin-bottom: 20px;
+    box-sizing: border-box;
+}
+
+/* 3. Premium Card */
+.premium {
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.2);
+    color: #ffffff;
+    font-weight: bold;
+    border: none;
+}
+
+/* 4. Таблица, списки и кнопки */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+}
+
+th, td {
+    border: 1px solid #cccccc;
+    padding: 10px;
+    text-align: left;
+}
+
+th {
+    background-color: #f7f9fc;
+}
+
+ol {
+    padding-left: 20px;
+}
+
+ol li {
+    margin-bottom: 8px;
+}
+
+button {
+    background-color: #4a90e2;
+    color: #ffffff;
+    border: none;
+    border-radius: 6px;
+    padding: 10px 18px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #357abd;
+}
+
+/* Подвал */
+#footer {
+    text-align: center;
+    color: #777777;
+    margin-top: 20px;
+}
